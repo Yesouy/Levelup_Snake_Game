@@ -1,0 +1,44 @@
+.grid {
+    width: 800px;
+    height: 800px;
+    border: 1px solid red;
+    margin: 0 auto;
+	/* display: flex; */
+    /* flex-wrap: wrap; */
+  }
+
+.grid div {
+    width: 38px;
+    height: 38px;
+    border: 1px black dotted;
+    float: left;
+  }
+
+.buttonGroup
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scoreboard
+{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.blue {
+    background: blue;
+	}
+  
+.red {
+	background: red;
+	}
+
+.green {
+    background: green;
+	}
+  
+.white {
+	background: white;
+	}
